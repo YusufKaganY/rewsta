@@ -1,0 +1,49 @@
+# Gizli bilgiler: Supabase ve TMDB anahtarları, imza dosyaları
+env.json
+env.*.json
+!env.example.json
+.env
+.env.*
+key.properties
+*.keystore
+*.jks
+
+# Derleme çıktıları (APK'nın içinde anahtarlar gömülüdür)
+/build/
+*.apk
+*.aab
+/android/app/debug
+/android/app/profile
+/android/app/release
+/coverage/
+
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+.widget_preview/
+**/doc/api/
+app.*.symbols
+app.*.map.json
+
+# Android: bilgisayara özel dosyalar
+/android/local.properties
+/android/.gradle/
+.cxx/
+
+# Düzenleyiciler
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# İşletim sistemi ve geçici dosyalar
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+*.log
+*.swp
+*.tmp
