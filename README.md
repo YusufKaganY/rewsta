@@ -7,6 +7,11 @@ izlemediğiniz bir bölüm konuşuluyorsa uygulama sizi içeri girmeden uyarır.
 Atatürk Üniversitesi Bilgisayar Mühendisliği Bölümü, Mobil Programlama dersi
 dönem projesidir (2026-2027 Güz).
 
+## Katkıda Bulunanlar (Contributors)
+
+* [@emre661](https://github.com/emre661) - Geliştirici
+* [@YusufKaganY](https://github.com/YusufKaganY) - Geliştirici
+
 ## Ekran görüntüleri
 
 | Akış | Keşfet | İçerik ve puanlama | Spoiler uyarısı |
